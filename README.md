@@ -1,2 +1,2 @@
 # Quickserve01-
-Specialise in delivering products and foot to the local area thohoyandou and outside thohoyandou 
+*Quickserve01*: Fast, local delivery of products & food in Thohoyandou. Get what you need, delivered to you! 🚀
